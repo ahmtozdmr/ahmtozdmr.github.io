@@ -23,7 +23,7 @@ const CUSTOM_DESCRIPTIONS = {
 };
 
 const FEATURED_REPOS = new Set(['rustremote']);
-const EXCLUDED_REPOS = new Set(['rustyard']);
+const EXCLUDED_REPOS = new Set(['rustyard', 'ahmtozdmr.github.io']);
 
 // Year
 const yearEl = document.getElementById('year');

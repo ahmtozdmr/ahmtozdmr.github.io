@@ -16,8 +16,12 @@ const LANG_COLORS = {
 const CUSTOM_DESCRIPTIONS = {
   rustremote:
     "Windows için sekmeli uzak bağlantı yöneticisi: SSH, SFTP, RDP, VNC, seri port ve web. Şifreli parola kasası ile mRemoteNG'ye açık kaynak alternatif (Rust & Tauri).",
-  PingView:
+  PasPing:
     "Excel'den yapıştırılan hostname/IP listesine sürekli ping atan, kurulumsuz ve yönetici yetkisi istemeyen tek dosyalık Windows aracı.",
+  iyiPing:
+    "PasPing'in iyi diliyle yazılmış sürümü: tek exe ile ping, port kontrolü ve Excel aktarımı.",
+  'iyi-icmp':
+    'iyi programlama diline yazdığım ping (ICMP) modülü. Depo, dilin bu modülü taşıyan kopyası.',
   'capraz-sec':
     "Agent skill: Gemini'ın kodunuzu güvenlik açıklarına karşı denetlemesini ve her bulguyu doğrulamasını sağlar (Beta).",
 };

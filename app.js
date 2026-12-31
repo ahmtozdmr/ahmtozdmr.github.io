@@ -22,12 +22,18 @@ const CUSTOM_DESCRIPTIONS = {
     "PasPing'in iyi diliyle yazılmış sürümü: tek exe ile ping, port kontrolü ve Excel aktarımı.",
   'iyi-icmp':
     'iyi programlama diline yazdığım ping (ICMP) modülü. Depo, dilin bu modülü taşıyan kopyası.',
+  'openvpn-noc':
+    'OpenVPN sunucuları için gerçek zamanlı izleme paneli: istemciler, sertifikalar, IP havuzu ve trafik. Demo verisiyle hemen denenebilir.',
+  'nagios-xi-ops':
+    'Nagios XI 5.x için agent skill ve ek paket gerektirmeyen Python araçları.',
+  'infra-agent-skills':
+    "Sunucu yönetimi için agent skill'leri: Dell OME ve iDRAC, OpenVPN, Zabbix, Nagios XI, Linux diskleri ve Rust denetimi.",
   'capraz-sec':
     "Agent skill: Gemini'ın kodunuzu güvenlik açıklarına karşı denetlemesini ve her bulguyu doğrulamasını sağlar (Beta).",
 };
 
 const FEATURED_REPOS = new Set(['rustremote']);
-const EXCLUDED_REPOS = new Set(['rustyard', 'ahmtozdmr.github.io']);
+const EXCLUDED_REPOS = new Set(['iyi', 'rustyard', 'ahmtozdmr.github.io']);
 
 // Year
 const yearEl = document.getElementById('year');
